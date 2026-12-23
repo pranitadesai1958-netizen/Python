@@ -1,8 +1,6 @@
-# predict the output:
+#explain why the code runs without declaration. Compare with C or Java
 
-x = input(" Enter number:")
+x = 100
 
-print(type(x))
-
-# explain the reason
-# in python the input() function always returns the value as string regardless of what we type
+# Python is dyanmically typed and type is checked runtime, the vairable c takes the value as int, however it C we need to mention the
+# datatype as int X = 100; and its checked during compiling the code.

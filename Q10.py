@@ -1,8 +1,5 @@
-# what will be the output:
+#explain how Python manages memory automatically.
+#why does the programmmer not need to explicitly allocate or free memory.
 
-print("10" + "20")
-print(10 + 20)
-
-# explain the difference
-# line 3 will consider numbers as string and will give the output as 1020
-# line 4 will print 30 considering as its the int datatype.
+# It automatically frees memory by allocating and deallocating the memory named as garbage collection.
+#for eg, if we put on loop for a variable result then it can reused the values within the loop.

@@ -1,19 +1,15 @@
-#what is the difference between:
+# What is the difference between:1) Function with parameter 2) Function without parameter
 
-a = 10
-b = 10
+# function with parameter: Its a varaible used within brackets while we write a function.
 
-#and
+def display(*no):
 
-a = [10]
-b = [20]
+    print(no)
 
-print(id(a))
-print(id(b))
+def main():
+    display (11, 12, 14)
 
-# the memory address will come as same.
+if __name__ == "__main__":
+    main()
 
-print(id(a))
-print(id(b))
 
-# the memory address will come as different

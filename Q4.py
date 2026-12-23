@@ -1,6 +1,10 @@
-from sys import getsizeof
+# Write a function that doesn't return anything just print a message. 
+#Explain the default return value of such function.
 
-x = 10
+def display():
+    print("Inside display:", display)
 
-print(getsizeof(x))
+display()
 
+
+# The console return the default value where display is stored as we haven't provide any other value or message to print inside display function. Its a none/void function.

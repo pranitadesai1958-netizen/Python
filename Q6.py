@@ -1,18 +1,9 @@
-# Problem Statement
-# Write a program that accepts two numbers from user and prints their:
+#Write a function to display: Data type, Memory address and Size in bytes of a variable entered by user.
 
+from sys import getsizeof
 
+No =int(input("Enter the number:"))
 
-a = int(input("enter number1 :"))
-b = int(input("enter number2 :"))
-
-print(a + b)
-
-print(a - b)
-
-print(a*b)
-
-print(a/b)
-
-
-
+print(type(No))
+print(id(No))
+print(getsizeof(No))
