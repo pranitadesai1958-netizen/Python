@@ -1,8 +1,8 @@
-# Predict the output:
+#write a program which accepts one number and prints all odd numbers till that number.
 
-a = 10
-b = 10
+num = int(input("enter the number:"))
 
-print(id(a) == id(b))
+value = 0
 
-# the function will return true value as its allocates same memory address
+for i in range(1,num+1,2):
+    print(i)

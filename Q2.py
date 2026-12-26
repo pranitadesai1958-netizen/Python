@@ -1,19 +1,10 @@
-#what is the difference between:
+#write a program which accepts one number and prints sum of first N natural numbers.
+no = int(input("enter the number:"))
+sum = 0
 
-a = 10
-b = 10
+for i in range(1, no+1):
+    sum = sum + i
+     
 
-#and
+print(sum)
 
-a = [10]
-b = [20]
-
-print(id(a))
-print(id(b))
-
-# the memory address will come as same.
-
-print(id(a))
-print(id(b))
-
-# the memory address will come as different

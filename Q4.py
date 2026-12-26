@@ -1,6 +1,9 @@
-from sys import getsizeof
+#write a program which accepts one number and prints all even numbers till that number.
 
-x = 10
+num = int(input("enter the number:"))
 
-print(getsizeof(x))
+value = 0
+
+for i in range(2,num+1,2):
+    print(i)
 

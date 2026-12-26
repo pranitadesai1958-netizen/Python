@@ -1,6 +1,11 @@
-a = 10
-b = 10
+#Write a program which accepts one number and prints factorial of that number.
 
-print(id(a))
+no = int(input("enter the number:"))
 
-print(id(b))
+fact = 1
+
+
+for i in range(1, no +1):
+    fact = fact *i
+
+print(fact)
