@@ -1,8 +1,9 @@
-# Predict the output:
+#Write a program which accepts one number and checks whether it is divisible by 3 and 5.
 
-a = 10
-b = 10
+num = int(input("enter the number:"))
 
-print(id(a) == id(b))
+if(num % 3==0) and (num%5==0):
+    print("number is divisible by 3 and 5")
 
-# the function will return true value as its allocates same memory address
+else:
+    print("number not divisible by 3 and 5")

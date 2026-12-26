@@ -1,19 +1,23 @@
-#what is the difference between:
+#Write a program which contains one function ChkGreater() that accepts two nos and print the greater no,
 
-a = 10
-b = 10
+def ChkGreater(a,b):
+    if a > b:
+     return a
+    else:
+     return b
 
-#and
 
-a = [10]
-b = [20]
 
-print(id(a))
-print(id(b))
+def main():
+    num1 = int(input("enter 1st number:"))
+    num2 = int(input("enter 2nd number:"))
 
-# the memory address will come as same.
+    result = ChkGreater(num1, num2)
 
-print(id(a))
-print(id(b))
+    print("The greater number is: ", result)
 
-# the memory address will come as different
+if __name__ =="__main__":
+   main()
+    
+    
+

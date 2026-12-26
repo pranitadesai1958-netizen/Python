@@ -1,8 +1,8 @@
-A = 10
+#Write a function that contains one function named as Display() which prints "Jay Ganesh" on console
 
-print(A)
+def Display():
+    x = input("Jay Ganesh...")
 
-print(type(A))
+    print(x)
 
-print(id(A))
-
+Display()
