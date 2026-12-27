@@ -1,19 +1,8 @@
-#what is the difference between:
+# write a program which accepts one number and prints count of digits in that number.
 
-a = 10
-b = 10
+num = int(input("enter the number:"))
 
-#and
 
-a = [10]
-b = [20]
+print(len(str(num)))
 
-print(id(a))
-print(id(b))
 
-# the memory address will come as same.
-
-print(id(a))
-print(id(b))
-
-# the memory address will come as different

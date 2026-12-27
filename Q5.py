@@ -1,8 +1,9 @@
-# Predict the output:
+# write a program which accepts one number and checks whether its a palindrome or not.
 
-a = 10
-b = 10
+num = int(input("Enter a number: "))
 
-print(id(a) == id(b))
 
-# the function will return true value as its allocates same memory address
+if str(num) == str(num)[::-1]:  # reverses the number(Str   )
+    print("Yes, it is a palindrome.")
+else:
+    print("No, it is not a palindrome.")
