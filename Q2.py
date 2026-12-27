@@ -1,15 +1,9 @@
-# What is the difference between:1) Function with parameter 2) Function without parameter
+#write a program which accepts radius of circle and prints area of the circle.
 
-# function with parameter: Its a varaible used within brackets while we write a function.
+r = float(input("enter the radius:"))
 
-def display(*no):
+pi = float(3.14)
 
-    print(no)
+Area = r * pi
 
-def main():
-    display (11, 12, 14)
-
-if __name__ == "__main__":
-    main()
-
-
+print("Area of circle is:", Area)

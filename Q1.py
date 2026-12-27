@@ -1,18 +1,9 @@
-# user defined function is: A function used to perform specific task ceated by user unlike inbuilt function taken from system.
+#write a program which accepts length and width of rectangle and prints area.
 
-def multiplication(no1, no2):
-    Result = 0
-    Result = no1 * no2
-    return Result
+length = float(input("enter the length:"))
 
-def main():
-    Value1 = int(input("enter first number:"))
-    Value2= int(input("enter second number:"))
+width = float(input("enter the width:"))
 
-    Ans = multiplication(Value1, Value2)
-    print("multiplication is:", Ans)
-    
+Area = float(str(length* width))
 
-
-if __name__ == "__main__":
-    main()
+print("Area of rectangle is:", Area)

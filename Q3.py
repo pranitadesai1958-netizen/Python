@@ -1,10 +1,26 @@
-# explain the reason: # we defined a function with no parameters in which we considered a variable x and 
-# gave the value 10 which was then displayed on console by print function. However we mentioned fun() so that it gets called, however mentioned print(x) 
-# once the program is run gives error as there is no context of print outside the function
+#write a program which accepts the number and check whether its a perfect number or not.
 
-def fun():   
-    x = 10
-    print(x)
+def Perfect(num):
+    Sum = 0
+    for i in range(1,(num//2)+1):
+        if(num%i==0):
+            Sum =Sum +i
+    return Sum
+            
 
-fun()
-print(x)
+def main():
+
+    no = int(input("Enter the number:"))
+
+    if no> 0 and Perfect(no) == no:
+        print("Its a perfect number")
+    else:
+        print("Its not a perfect number")
+
+if __name__ =="__main__":
+    main()
+
+
+
+
+    
