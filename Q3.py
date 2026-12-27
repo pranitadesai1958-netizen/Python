@@ -1,6 +1,22 @@
-a = 10
-b = 10
+#write a program which accepts one number and prints sum of digits
 
-print(id(a))
+def Add(no):
+    result = 0
 
-print(id(b))
+    for num in str(no):
+        result+= int(num)
+        
+
+    return result
+
+
+def main():
+    num = int(input("enter the number:"))
+    total = Add(num)
+
+    print("addition of digits is:", total)
+
+
+
+if __name__ == "__main__":
+    main()
